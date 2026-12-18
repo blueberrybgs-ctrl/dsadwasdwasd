@@ -1,0 +1,5 @@
+name: RankChatDisplay
+version: 1.0.0
+main: com.example.rankchat.RankChatDisplay
+api-version: '1.21'
+description: Displays existing scoreboard rank teams in chat. Does not create or manage ranks.
